@@ -9586,12 +9586,12 @@ __metadata:
   linkType: hard
 
 "notion-to-md@npm:^3.1.1":
-  version: 3.1.9
-  resolution: "notion-to-md@npm:3.1.9"
+  version: 3.1.10
+  resolution: "notion-to-md@npm:3.1.10"
   dependencies:
     markdown-table: "npm:^2.0.0"
     node-fetch: "npm:2"
-  checksum: 10c0/8ad7c544ed5ade9cfe409cfd6a160bc82f26e95723e567db28d007e938da17323592cf0232d821eaea86f41d5dac9c7a2b5663ffc596bf49e7caaefccaecbbb2
+  checksum: 10c0/8622ef7731adc677faa32774d609fc28929ca57e51cc7e8a8643a078ece7ffc91c4c3ad377b712ad90e860fd3905d8b55d9a200ae70a1fb51a042e671cb1306d
   languageName: node
   linkType: hard
 
