@@ -23,12 +23,14 @@ const indefiniteArticles = {
     [Gender.HankjoennHokjoenn]: 'en/ei',
     [Gender.Hokjoenn]: 'ei',
     [Gender.Inkjekjoenn]: 'et',
+    [Gender.Ukjent]: '',
   },
   [Dictionary.Nynorskordboka]: {
     [Gender.Hankjoenn]: 'ein',
     [Gender.HankjoennHokjoenn]: 'ein/ei',
     [Gender.Hokjoenn]: 'ei',
     [Gender.Inkjekjoenn]: 'eit',
+    [Gender.Ukjent]: '',
   },
 };
 
