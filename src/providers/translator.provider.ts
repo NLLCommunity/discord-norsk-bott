@@ -63,8 +63,7 @@ export function getEnumKeyByValue<T extends Record<string, string>>(
   value: string,
 ): keyof T | undefined {
   return Object.keys(enumType).find((key) => enumType[key] === value) as
-    | keyof T
-    | undefined;
+    keyof T | undefined;
 }
 
 const MessageText = {
@@ -463,8 +462,7 @@ export class TranslatorProvider {
       'deferred' in interaction && interaction.deferred
         ? interaction.editReply(...args)
         : interaction.reply(...args)) as
-      | typeof interaction.reply
-      | typeof interaction.editReply;
+      typeof interaction.reply | typeof interaction.editReply;
 
     let sourceLang = from as SourceLanguage | undefined;
 

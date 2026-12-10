@@ -5,8 +5,7 @@ import { getEmojiData } from '../../types/index.js';
 export class IsTranslateEmojiGuard implements CanActivate {
   async canActivate(context: ExecutionContext): Promise<boolean> {
     const reaction = context.getArgByIndex(0) as
-      | MessageReaction
-      | PartialMessageReaction;
+      MessageReaction | PartialMessageReaction;
 
     if (
       !reaction.emoji.name ||

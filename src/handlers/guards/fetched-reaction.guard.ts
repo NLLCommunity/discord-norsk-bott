@@ -6,8 +6,7 @@ export class FetchedReactionGuard implements CanActivate {
 
   async canActivate(context: ExecutionContext): Promise<boolean> {
     const reaction = context.getArgByIndex(0) as
-      | MessageReaction
-      | PartialMessageReaction;
+      MessageReaction | PartialMessageReaction;
 
     if (reaction.partial) {
       try {
