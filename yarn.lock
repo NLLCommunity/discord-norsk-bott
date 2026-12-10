@@ -3823,12 +3823,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/core@npm:^1.68.0":
-  version: 1.71.5
-  resolution: "@posthog/core@npm:1.71.5"
+"@posthog/core@npm:^1.72.0":
+  version: 1.72.0
+  resolution: "@posthog/core@npm:1.72.0"
   dependencies:
     "@posthog/types": "npm:^1.428.1"
-  checksum: 10c0/c6a397f6d72e26410c066b70cf6bb1c3cd7b170a59416b4f40ca2cb65312d89550128ae7e2a316b78246168aee74b4b098dbc991883334e05b4254e3a5ca883a
+  checksum: 10c0/f292b7d24d4e84e7357f8cac80db0fbb88207ddcc4daf8599799b80002706c75dbf6c06f532e2284e0d49411273d90831d68b85295b0670c0233f09a03a20516
   languageName: node
   linkType: hard
 
@@ -6265,7 +6265,7 @@ __metadata:
     jest: "npm:^30.0.0"
     notion-to-md: "npm:^3.1.1"
     p-limit: "npm:^7.0.0"
-    posthog-node: "npm:^5.0.0"
+    posthog-node: "npm:^6.0.0"
     prettier: "npm:^3.3.3"
     reflect-metadata: "npm:^0.2.2"
     rxjs: "npm:^7.8.1"
@@ -10273,11 +10273,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"posthog-node@npm:^5.0.0":
-  version: 5.74.0
-  resolution: "posthog-node@npm:5.74.0"
+"posthog-node@npm:^6.0.0":
+  version: 6.8.3
+  resolution: "posthog-node@npm:6.8.3"
   dependencies:
-    "@posthog/core": "npm:^1.68.0"
+    "@posthog/core": "npm:^1.72.0"
   peerDependencies:
     "@opentelemetry/api": ^1.2.0
     "@react-email/render": ^2.1.0
@@ -10289,7 +10289,7 @@ __metadata:
       optional: true
     rxjs:
       optional: true
-  checksum: 10c0/a923591da11b176e3a31dd94087a3459201cbb261a4ee9a96f4b71e5599d9aad0d9b49c5bd9949c4f3180ab479200af04afbf7c56b15913ecc49da22f351d335
+  checksum: 10c0/d389198f01da5d17f8766bffc39bd3d0d6c5e8bf30f01863ca5c45e49e906efa72df885b4095100ad575c4843791e5f4bce3ef080ddf959d1509660521727f7f
   languageName: node
   linkType: hard
 
