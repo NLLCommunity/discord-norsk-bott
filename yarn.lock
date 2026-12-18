@@ -3276,8 +3276,8 @@ __metadata:
   linkType: hard
 
 "@nestjs/common@npm:^12.0.0":
-  version: 12.7.0
-  resolution: "@nestjs/common@npm:12.7.0"
+  version: 12.7.2
+  resolution: "@nestjs/common@npm:12.7.2"
   dependencies:
     "@standard-schema/spec": "npm:1.1.0"
     file-type: "npm:22.3.0"
@@ -3295,7 +3295,7 @@ __metadata:
       optional: true
     class-validator:
       optional: true
-  checksum: 10c0/7fa38fc81bda2198889c7352172622e4c2e455bcd2999f44d8c7861c80f1f42115ddc5f9537e15e359dcc47aec75c2e0dd10dc996564ce68decf68460fff3acb
+  checksum: 10c0/e59831b2002cb465e00a8dc524f47e91fb18a26315be5782e70b3a8407881c57e6394f0c3f4ca3d27152f1d0b947c4d33fb1f131454ea2ad65ae408e41c48b46
   languageName: node
   linkType: hard
 
@@ -3315,8 +3315,8 @@ __metadata:
   linkType: hard
 
 "@nestjs/core@npm:^12.0.0":
-  version: 12.7.0
-  resolution: "@nestjs/core@npm:12.7.0"
+  version: 12.7.2
+  resolution: "@nestjs/core@npm:12.7.2"
   dependencies:
     "@standard-schema/spec": "npm:1.1.0"
     fast-safe-stringify: "npm:2.1.1"
@@ -3338,7 +3338,7 @@ __metadata:
       optional: true
     "@nestjs/websockets":
       optional: true
-  checksum: 10c0/72d817a88410449908129fa5fb817fc490b03d23182ceb79c8742dc9b485f5606095257a8118dbf9f135108df505cf0155c08205b8b9d8f55f8482b60f8b9a5a
+  checksum: 10c0/18c12bc378369767e1c099c5b20bf37df64a3f52488caa5884475167b47b1f0f232e983c6ac8830d0001d5443779150938fbf5b6105c073d3660cb893127d92b
   languageName: node
   linkType: hard
 
@@ -3379,8 +3379,8 @@ __metadata:
   linkType: hard
 
 "@nestjs/testing@npm:^12.0.0":
-  version: 12.7.0
-  resolution: "@nestjs/testing@npm:12.7.0"
+  version: 12.7.2
+  resolution: "@nestjs/testing@npm:12.7.2"
   dependencies:
     tslib: "npm:2.9.1"
   peerDependencies:
@@ -3393,7 +3393,7 @@ __metadata:
       optional: true
     "@nestjs/platform-express":
       optional: true
-  checksum: 10c0/9773757f461a7fda6b5faf6093224a35447c918f1e75fe015de3bc40a83e1ef27cc75290c29d13f1f605d9bb9bb8d5179ffc384a4fbd45c88cca4ca14837f5c2
+  checksum: 10c0/70b28c29d59c622d9f93d187476d701a9162051f92652aae807ca8583f3ec6fe83559d13bf9c9fdd8d948c2d266c12da3c501033698fbd43ed0b9ffe74f3a3c6
   languageName: node
   linkType: hard
 
