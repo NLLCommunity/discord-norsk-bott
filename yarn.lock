@@ -9593,8 +9593,8 @@ __metadata:
   linkType: hard
 
 "posthog-node@npm:^6.0.0":
-  version: 6.10.3
-  resolution: "posthog-node@npm:6.10.3"
+  version: 6.11.0
+  resolution: "posthog-node@npm:6.11.0"
   dependencies:
     "@posthog/core": "npm:^1.73.8"
   peerDependencies:
@@ -9608,7 +9608,7 @@ __metadata:
       optional: true
     rxjs:
       optional: true
-  checksum: 10c0/a0b652093bf16b2e7b7a93b0a61d286e9a47b29e58fde5687805005e1198ced295723f11808f7df89cb455e355c16fc3ea0926bc4c59684a3a3c47b25608a9c5
+  checksum: 10c0/b8182e8d674ef5a335b79e549fdc56b109ebfbef0e2efe763af9c81d61d4c2834705b6d4f5113965c5ba51e17a4a13cdadcc7d67dc103b7c1c884d35bf672388
   languageName: node
   linkType: hard
 
