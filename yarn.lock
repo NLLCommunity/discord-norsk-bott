@@ -3624,19 +3624,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/core@npm:^1.73.8":
-  version: 1.73.8
-  resolution: "@posthog/core@npm:1.73.8"
+"@posthog/core@npm:^1.74.0":
+  version: 1.74.0
+  resolution: "@posthog/core@npm:1.74.0"
   dependencies:
-    "@posthog/types": "npm:^1.430.1"
-  checksum: 10c0/d65031bf522525a295e2a00de6101b6e64684663e2f13e779a46523ae874bbcbb9bd4da6723a8f91ad1734fcbab6eb7d9c4ec5dd9bb7592ef239e9e05dbe071f
+    "@posthog/types": "npm:^1.430.2"
+  checksum: 10c0/1c6bef5b05eb585de34396fc296bd7073081362412c4f75cb20d5e42937acf3879ed2950dbfce3af9d84e601b7f776b5aa2e19634ee78bc606dcb97cefc8e736
   languageName: node
   linkType: hard
 
-"@posthog/types@npm:^1.430.1":
-  version: 1.430.1
-  resolution: "@posthog/types@npm:1.430.1"
-  checksum: 10c0/ca69b1c1e1480e3d806e59693ef90c4be44983f9d87bcf5c73d6122316b81d51fa3fe88adbca69a2a1290cd49ae022c3dd1bc4dc52919a541c086ef58fb1387b
+"@posthog/types@npm:^1.430.2":
+  version: 1.430.2
+  resolution: "@posthog/types@npm:1.430.2"
+  checksum: 10c0/aac4fe0301826bbf7b9cc33471c5d42057a6569f098a5dce5ca032ab55c377e83be0b1a1db0a447e1130b96b93b9eee5f2e6d62f969a87e5772ca43fd46c210e
   languageName: node
   linkType: hard
 
@@ -9593,10 +9593,10 @@ __metadata:
   linkType: hard
 
 "posthog-node@npm:^6.0.0":
-  version: 6.10.3
-  resolution: "posthog-node@npm:6.10.3"
+  version: 6.13.1
+  resolution: "posthog-node@npm:6.13.1"
   dependencies:
-    "@posthog/core": "npm:^1.73.8"
+    "@posthog/core": "npm:^1.74.0"
   peerDependencies:
     "@opentelemetry/api": ^1.2.0
     "@react-email/render": ^2.1.0
@@ -9608,7 +9608,7 @@ __metadata:
       optional: true
     rxjs:
       optional: true
-  checksum: 10c0/a0b652093bf16b2e7b7a93b0a61d286e9a47b29e58fde5687805005e1198ced295723f11808f7df89cb455e355c16fc3ea0926bc4c59684a3a3c47b25608a9c5
+  checksum: 10c0/8e0c9a9ca50f3cd8ca0a0bccc0dba112d9c74180a59bdecfb953f457aff411d79cbe3b7cee05a90eb2bc66d1e8d6c192de81a9c6a2f1cd1432913a46ec7a7de7
   languageName: node
   linkType: hard
 
