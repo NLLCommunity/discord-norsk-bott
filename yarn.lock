@@ -3692,12 +3692,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@posthog/core@npm:^1.74.1":
-  version: 1.74.1
-  resolution: "@posthog/core@npm:1.74.1"
+"@posthog/core@npm:^1.74.3":
+  version: 1.74.3
+  resolution: "@posthog/core@npm:1.74.3"
   dependencies:
     "@posthog/types": "npm:^1.430.2"
-  checksum: 10c0/4d3312cc0faeb961c054b3b0982484c02a758e2ad4dc3d6d30530268282497383e819069b7fce7495ff0adf228692e1048667b8332415d20cc35b9cfb78ffbe1
+  checksum: 10c0/ff39aa3a0ffec397c905445bf07ee89c0a80f85e3704f90a42fa6a2f5edbdd1c9d69b283e2ba45cc1f05581a99a7857750c0c6854c56a93a9b24df8cb39e710b
   languageName: node
   linkType: hard
 
@@ -9689,10 +9689,10 @@ __metadata:
   linkType: hard
 
 "posthog-node@npm:^6.0.0":
-  version: 6.13.3
-  resolution: "posthog-node@npm:6.13.3"
+  version: 6.13.4
+  resolution: "posthog-node@npm:6.13.4"
   dependencies:
-    "@posthog/core": "npm:^1.74.1"
+    "@posthog/core": "npm:^1.74.3"
   peerDependencies:
     "@opentelemetry/api": ^1.2.0
     "@react-email/render": ^2.1.0
@@ -9704,7 +9704,7 @@ __metadata:
       optional: true
     rxjs:
       optional: true
-  checksum: 10c0/2f4fc508035dbb721816291e347f845bcbf87cffbfb569af9cc533b1d7087e6546b4ab8960ca715688c3882faea4ee5c544171fbed876aa441e35bfa336229c2
+  checksum: 10c0/b63dd10087856cf9f46363d02b3a38769b3aae8dcc882bc60c1fc69bd061860cbe0fe8272b5fc0761986ea08aa436c41ed116f16c179a125577e76bf3f166ec1
   languageName: node
   linkType: hard
 
