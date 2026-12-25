@@ -34,7 +34,7 @@
     "discord.js": "^14.15.3",
     "discourser": "patch:discourser@npm%3A2.1.0#~/.yarn/patches/discourser-npm-2.1.0-37d7eb7aeb.patch",
     "fast-levenshtein": "^3.0.0",
-    "graphql": "^16.9.0",
+    "graphql": "^17.0.0",
     "graphql-request": "^7.1.0",
     "notion-to-md": "^3.1.1",
     "p-limit": "^7.0.0",
