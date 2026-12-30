@@ -7186,9 +7186,9 @@ __metadata:
   linkType: hard
 
 "graphql@npm:^16.9.0":
-  version: 16.15.0
-  resolution: "graphql@npm:16.15.0"
-  checksum: 10c0/b97c78a02dab6392cdc492e78290bca479b5881dbeeefaed79cc88128b0e9a810feea043da61c5cd086f1af645dc9c46d61ed5297995031d8542a11c94f7cd0f
+  version: 16.16.0
+  resolution: "graphql@npm:16.16.0"
+  checksum: 10c0/880cba8c07151afd6caa61ca1ac10c405f30d647d1f2e4f4abbdad64d770655b06177e5da5b674e3f2f551cce0695eb0d51d6f3d451f85d488d10043fb021a3c
   languageName: node
   linkType: hard
 
